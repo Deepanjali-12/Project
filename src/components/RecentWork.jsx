@@ -87,7 +87,7 @@ const RecentWork = () => {
                                 );
                             }
                             )}</ul>
-                            <a href="https://github.com/" className='py-3 px-5 rounded-lg bg-blue-500 cursor-pointer flex item-center justify-center text-white font-medium '>Source Code</a>
+                            <a href="https://github.com/deepanjali1201" className='py-3 px-5 rounded-lg bg-blue-500 cursor-pointer flex item-center justify-center text-white font-medium '>Source Code</a>
                          
                     </li>
                     

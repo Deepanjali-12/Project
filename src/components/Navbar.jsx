@@ -1,5 +1,5 @@
 import React from 'react'
-import Resume from "../assets/Resume.pdf";
+import Resume from "../assets/Deepanjali Pal  - Resume.pdf";
 
 
 const Navbar = () => {

@@ -12,12 +12,12 @@ const socialMedia = [
     {
         id:2,
         icon: <FaGithub className="text-white text-3xl hover:text-orange-500"/>,
-        url: "https://github.com/",
+        url: "https://github.com/deepanjali1201",
     },
     {
         id:3,
         icon:<FaLinkedin className="text-white text-3xl hover:text-red-500" />,
-        url: "https://www.linkedin.com",
+        url: "https://www.linkedin.com/in/deepanjali-pal-75a3a2321/",
     },
 {
     id:4,

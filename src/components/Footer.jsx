@@ -24,11 +24,11 @@ const Footer = () => {
           <h2 className='text-2xl font-bold text-yellow-400 text-center'>Follow Me</h2>
           <ul className='flex flex-col justify-center items-center'>
             <li>
-              <a href="https://www.linkedin.com">
+              <a href="https://www.linkedin.com/in/deepanjali-pal-75a3a2321/m">
               <FaLinkedin className="text-white-400 text-xl text-center justify-center hover:text-blue-400"/>
               </a>
             </li>
-            <li><a href="https://github.com/">
+            <li><a href="https://github.com/deepanjali1201">
             <FaGithub className="text-white-400 text-xl hover:text-blue-400"/></a></li>
             <li><a href="https://www.facebook.com">
             <FaFacebook className="text-white-400 text-xl hover:text-blue-400"/></a></li>
